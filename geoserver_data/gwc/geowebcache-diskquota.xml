@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gwcQuotaConfiguration>
+  <enabled>true</enabled>
+  <cacheCleanUpFrequency>5</cacheCleanUpFrequency>
+  <cacheCleanUpUnits>MINUTES</cacheCleanUpUnits>
+  <maxConcurrentCleanUps>2</maxConcurrentCleanUps>
+  <globalExpirationPolicyName>LRU</globalExpirationPolicyName>
+  <globalQuota>
+    <value>10</value>
+    <units>GiB</units>
+  </globalQuota>
+</gwcQuotaConfiguration>
