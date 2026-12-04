@@ -4,3 +4,8 @@
 # Except this file
 !.gitignore
 
+# Keep the GeoWebCache disk quota configuration under version control
+!gwc/
+gwc/*
+!gwc/geowebcache-diskquota.xml
+
