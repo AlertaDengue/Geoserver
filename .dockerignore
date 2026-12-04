@@ -1,2 +1,7 @@
 build/
 postgis/
+geoserver_data/
+test/
+import.json
+.git/
+*.gpkg
